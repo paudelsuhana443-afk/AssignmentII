@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container">
+    <h2>Internships</h2>
+    <a href="/add_internship" class="add-btn">Add New Internship</a><br><br>
+    <input type="text" placeholder="Search internships" class="search"><br><br>
+
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Company Name</th>
+            <th>Position Title</th>
+            <th>Location</th>
+            <th>Duration</th>
+            <th>Action</th>
+        </tr>
+
+        {% for internship in internships %}
+
+        <tr>
+            <td>{{ internship.id }}</td>
+            <td>{{ internship.company }}</td>
+            <td>{{ internship.title }}</td>
+            <td>{{ internship.location }}</td>
+            <td>{{ internship.duration }}</td>
+
+            <td>
+                <a href="/edit_internship/{{ internship.id }}" class="edit-btn">Edit</a>
+                <a href="/delete_internship/{{ internship.id }}" class="delete-btn">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+
+    </table>
+</div>
+{% endblock %}

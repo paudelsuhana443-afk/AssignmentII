@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Edit Student</h2>
+
+<form method="POST">
+    <input type="text" name="name" value="{{ data.name }}">
+    <input type="email" name="email" value="{{ data.email }}">
+    <input type="text" name="phone" value="{{ data.phone }}">
+
+    <button>Update</button>
+
+</form>
+
+{% endblock %}

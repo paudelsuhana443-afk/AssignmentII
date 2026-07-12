@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<header>
+<nav>
+    <ul>
+        <li>
+            <a href="#">Home</a>
+            <a href="student.html">Student</a>
+            <a href="application.html">Application</a>
+            <a href="internship.html">Internship</a>
+        </li>
+    </ul>
+</nav>
+</header>
+     <div class="logo">Internship Tracking System</div>
+    <section class="title">
+        <h1>Welcome to Internship Tracking System</h1>
+        <p>Manage Students, Internships and Applications in one place.</p>
+    </section>
+    <section class="containers"
+    >
+        <div class="container">
+            <h2>Students</h2>
+            <p>Total Students</p>
+            <h1>8</h1>
+            <button class="blue">View Students</button>
+        </div>
+
+        <div class="container">
+            <h2>Internships</h2>
+            <p>Total Internships</p>
+            <h1>6</h1>
+            <button class="green">View Internships</button>
+        </div>
+
+            <div class="container">
+            <h2>Applications</h2>
+            <p>Total Applications</p>
+            <h1>9</h1>
+            <button class="purple">View Applications</button>
+        </div>
+    </section>
+</body>
+</html>
